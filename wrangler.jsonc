@@ -1,0 +1,10 @@
+// Cloudflare Worker "portfolio": serves site/ as static files at mandalmanish.com and www.mandalmanish.com.
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "mandalmanish.com", "custom_domain": true },
+    { "pattern": "www.mandalmanish.com", "custom_domain": true }
+  ]
+}
